@@ -1,3 +1,4 @@
 1. Time-Distributed ElasticNet Regression 
-2. Time_Distributed MultilayerPerceptron
+2. Time-Distributed MultilayerPerceptron
 3. Melchior
+4. IDEC

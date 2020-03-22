@@ -1,9 +1,37 @@
-1. Time-Distributed ElasticNet Regression 
+**Time-Distributed ElasticNet Regression**
 
-2. Time-Distributed MultilayerPerceptron
+<img 
+  src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/td_enet.png"
+  width="700"
+  height="300"
+/>
 
-3. Melchior
+<br>
 
-4. Model Characteristics
+**Time-Distributed MultilayerPerceptron**
 
-5. Optimization Process
+<img 
+  src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/td_mlp.png"
+  width="700"
+  height="400"
+/>
+
+<br>
+
+**Melchior**
+
+<img 
+  src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/melchior.png"
+  width="700"
+  height="700"
+/>
+
+<br>
+
+### Model Characteristics
+
+<img 
+  src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/architectures_characteristics.pdf"
+  width="400"
+  height="300"
+/>

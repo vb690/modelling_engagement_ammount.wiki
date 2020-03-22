@@ -3,3 +3,7 @@
 2. Time-Distributed MultilayerPerceptron
 
 3. Melchior
+
+4. Model Characteristics
+
+5. Optimization Process

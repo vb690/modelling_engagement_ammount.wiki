@@ -53,4 +53,4 @@
 | Churn Probability | Float (0.0, 0.5, 1.0) |  Numerical encoding of the state of an user after all the played sessions. <br>   Values of 1.0 and 0.0 indentify users considered in the churning  and not <br> churning state, a value of 0.5 indentify users whom state can't be determined. |
 | Survival Time     |       Float > 0       |  Amount of time, in minutes, an user will play after a game session finishes. <br> It is computed subtracting the current time played from the total time played.                                                                               |
 | Survival Sessions |      Integer > 0      |  Number of sessions an user will play after a game session finishes.<br>  It is computed subtracting the current number of played sessions from <br> the total number of played sessions.                                                       |
-| Absence           |       Float > 0       | Amount of time, in minutes, it will pass between    
+| Absence           |       Float > 0       | Amount of time, in minutes, between the end of a game session and the start of a new one.  

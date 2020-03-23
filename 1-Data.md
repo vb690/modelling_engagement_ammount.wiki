@@ -39,9 +39,9 @@
 
 | Metric Name     | Type              | Description                                                                 |
 |-----------------|:-------------------:|-----------------------------------------------------------------------------|
-| Hour of the Day | Integer ≥ 0 < 23  | Numerical encoding of the hour of the day <br> when a game session started  |
+| Hour of the Day | Integer ≥ 0 < 24  | Numerical encoding of the hour of the day <br> when a game session started  |
 | Day of the Week | Integer ≥ 0 < 6   | Numerical encoding of the day of the week <br> when a game session started  |
-| Day of the Year | Integer ≥ 0 < 365 | Numerical encoding of the day of the year <br> when a game session started  |
+| Day of the Year | Integer ≥ 0 < 366 | Numerical encoding of the day of the year <br> when a game session started  |
 | Area            | Integer ≥ 0       | Numerical encoding of the nation <br> where a game session started          |
 
 <br>

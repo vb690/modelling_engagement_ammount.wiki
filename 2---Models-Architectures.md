@@ -1,5 +1,7 @@
 **Time-Distributed ElasticNet Regression**
 
+Best Hyperparameters
+
 <img 
   src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/td_enet.png"
   width="700"
@@ -10,6 +12,8 @@
 
 **Time-Distributed MultilayerPerceptron**
 
+Best Hyperparameters
+
 <img 
   src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/td_mlp.png"
   width="700"
@@ -19,6 +23,8 @@
 <br>
 
 **Melchior**
+
+Best Hyperparameters
 
 <img 
   src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/melchior.png"

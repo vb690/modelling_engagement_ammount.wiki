@@ -2,6 +2,8 @@
 
 Best Hyperparameters
 
+Final Architecture
+
 <img 
   src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/td_enet.png"
   width="700"
@@ -14,6 +16,8 @@ Best Hyperparameters
 
 Best Hyperparameters
 
+Final Architecture
+
 <img 
   src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/td_mlp.png"
   width="700"
@@ -25,6 +29,8 @@ Best Hyperparameters
 **Melchior**
 
 Best Hyperparameters
+
+Final Architecture
 
 <img 
   src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/melchior.png"

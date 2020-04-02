@@ -1,3 +1,9 @@
+**Hyperband Parameters**
+```
+Maximum Number of Epochs: 30
+Hyperband Iterations: 5
+Stopping Strategy: Early stopping monitoring validation loss, wih minum delta of 0.0001 and a patience of 5 epochs
+```
 **Time-Distributed ElasticNet Regression**
 
 Best Hyperparameters

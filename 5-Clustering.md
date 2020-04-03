@@ -1,3 +1,40 @@
+## Mini Batch k-means parameters
+```
+Minimum number of k: 2
+Maximum number of k: 10
+Batch Size: 128
+Maximum Number of Iterations: 2000 
+Number of Initializations: 500
+```
+
+The algorithm we employed for detecting the elbow:
+
+```python
+import numpy as np
+
+def auto_elbow(n_clusters, inertias):
+    '''
+    Args:
+    n_clusters: list of integers, number of centroids explored
+    inertias: list of floats, inertia associated to each centroid
+
+    Returns:
+    optimal_k: integer, number of centroids correspondednt to the elbow
+    '''
+    y = (inertias[0], inertias[-1])
+    x = (n_clusters[0], n_clusters[-1])
+
+    alpha, beta = np.polyfit(
+        x,
+        y,
+        1
+    )
+    grad_line = [beta+alpha*k for k in n_clusters]
+    optimal_k = np.argmax([l - i for l, i in zip(grad_line, inertias)])
+    optimal_k = optimal_k + 1
+    return optimal_k
+```
+
 ## HMS
 **Targets Embedding Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/hms/emb_hms.png)

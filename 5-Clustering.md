@@ -30,15 +30,30 @@
 
 ## JC4
 **Targets Embedding Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/jc4/emb_jc4.png)
+
 **Clusters Embedding Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/jc4/emb_cluster_jc4.png)
+
 **Clusters Traces Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/jc4/combined_plot_jc4.png)
 
 ## LIS
 **Targets Embedding Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lis/emb_lis.png)
+
 **Clusters Embedding Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lis/emb_cluster_lis.png)
+
 **Clusters Traces Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lis/combined_plot_lis.png)
 
 ## LISBF 
 **Targets Embedding Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lisbf/emb_lisbf.png)
+
 **Clusters Embedding Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lisbf/emb_cluster_lisbf.png)
+
 **Clusters Traces Visualization**
+![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lisbf/combined_plot_lisbf.png)

@@ -79,6 +79,10 @@ Final Architecture
 
 **Melchior**
 
+
+All the recurrent layers use long short-term memory cells
+
+
 Best Hyperparameters
 
 ```

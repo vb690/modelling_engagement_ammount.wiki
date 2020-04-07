@@ -1,4 +1,4 @@
-## Mini Batch k-means parameters
+### Mini Batch k-means parameters
 ```
 Minimum number of k: 2
 Maximum number of k: 10
@@ -35,7 +35,7 @@ def auto_elbow(n_clusters, inertias):
     return optimal_k
 ```
 
-## HMS
+### HMS
 **Targets Embedding Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/hms/emb_hms.png)
 
@@ -45,7 +45,7 @@ def auto_elbow(n_clusters, inertias):
 **Clusters Traces Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/hms/combined_plot_hms.png)
 
-## HMG
+### HMG
 **Targets Embedding Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/hmg/emb_hmg.png)
 
@@ -55,7 +55,7 @@ def auto_elbow(n_clusters, inertias):
 **Clusters Traces Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/hmg/combined_plot_hmg.png)
 
-## JC3
+### JC3
 **Targets Embedding Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/jc3/emb_jc3.png)
 
@@ -65,7 +65,7 @@ def auto_elbow(n_clusters, inertias):
 **Clusters Traces Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/jc3/combined_plot_jc3.png)
 
-## JC4
+### JC4
 **Targets Embedding Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/jc4/emb_jc4.png)
 
@@ -75,7 +75,7 @@ def auto_elbow(n_clusters, inertias):
 **Clusters Traces Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/jc4/combined_plot_jc4.png)
 
-## LIS
+### LIS
 **Targets Embedding Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lis/emb_lis.png)
 
@@ -85,7 +85,7 @@ def auto_elbow(n_clusters, inertias):
 **Clusters Traces Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lis/combined_plot_lis.png)
 
-## LISBF 
+### LISBF 
 **Targets Embedding Visualization**
 ![](https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/clusters/lisbf/emb_lisbf.png)
 

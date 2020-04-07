@@ -1,7 +1,7 @@
 ### Mini Batch k-means parameters
 ```
-Minimum number of k: 2
-Maximum number of k: 10
+Minimum number of considered k: 2
+Maximum number of considered k: 10
 Batch Size: 128
 Maximum Number of Iterations: 2000 
 Number of Initializations: 500

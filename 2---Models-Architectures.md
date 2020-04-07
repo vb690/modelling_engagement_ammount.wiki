@@ -1,12 +1,15 @@
-**Hyperband Parameters**
+### Hyperband Parameters
 ```
 Maximum Number of Epochs: 30
-Hyperband Iterations: 5
+Hyperband Iterations: 1
 Stopping Strategy: Early stopping monitoring validation loss, wih minum delta of 0.0001 and a patience of 5 epochs
 ```
+
+### Best Perfroming Models
+
 **Time-Distributed ElasticNet Regression**
 
-Best Hyperparameters
+Hyperparameters
 
 ```
 embedding_area_output: 100
@@ -41,7 +44,7 @@ Final Architecture
 
 **Time-Distributed MultilayerPerceptron**
 
-Best Hyperparameters
+Hyperparameters
 
 ```
 embedding_area_output: 175
@@ -83,7 +86,7 @@ Final Architecture
 All the recurrent layers use long short-term memory cells
 
 
-Best Hyperparameters
+Hyperparameters
 
 ```
 embedding_area_output: 175

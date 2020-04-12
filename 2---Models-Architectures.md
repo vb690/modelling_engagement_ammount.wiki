@@ -2,7 +2,9 @@
 ```
 Maximum Number of Epochs: 30
 Hyperband Iterations: 1
-Stopping Strategy: Early stopping monitoring validation loss, wih minum delta of 0.0001 and a patience of 5 epochs
+Stopping Strategy: Early stopping monitoring validation loss.
+                   Minum delta: 0.0001.
+                   Patience: 5 epochs.
 ```
 
 ### Best Perfroming Models
@@ -159,6 +161,9 @@ Final Architecture
 <br>
 
 ### Model Characteristics
+
+Each model's hyperparameters are the best hyperparameters with respect to the loss on the validation set.
+Therefore even if Melchior has many more parameters than Time-Distributed Multilayer Perceptron, from the tuning process it resulted that increasing the size of this last one would have not had a beneficial effect on perfromance.
 
 <img 
   src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/architectures_characteristics.pdf"

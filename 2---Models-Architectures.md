@@ -162,11 +162,14 @@ Final Architecture
 
 ### Model Characteristics
 
-Each model's hyperparameters are the best hyperparameters with respect to the loss on the validation set.
-Therefore even if Melchior has many more parameters than Time-Distributed Multilayer Perceptron, from the tuning process it resulted that increasing the size of this last one would have not had a beneficial effect on perfromance.
-
 <img 
   src="https://github.com/vb690/modelling_engagement_ammount/blob/master/wiki_images/models/architectures_characteristics.pdf"
   width="400"
   height="300"
 />
+
+N.B.
+
+Each model's hyperparameters are the best hyperparameters with respect to the loss on the validation set.
+
+This means that even if Melchior has many more parameters than Time-Distributed Multilayer Perceptron, from the tuning process it resulted that increasing the size of this last one would have not had a beneficial effect on its perfromance.
